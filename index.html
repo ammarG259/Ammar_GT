@@ -1,1 +1,65 @@
-
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>عمار جي تي | AMMAR GPT</title>
+<style>
+*{box-sizing:border-box}
+body{
+margin:0;background:#090909;color:white;
+font-family:Arial,sans-serif;
+}
+header{
+background:#151515;padding:20px;
+border-bottom:2px solid #e00020;
+text-align:center;
+}
+h1{color:#ff1535;margin:0}
+main{max-width:750px;margin:35px auto;padding:15px}
+.welcome{text-align:center;margin:50px 0}
+.welcome h2{color:#ff2442}
+.chat{
+background:#171717;border:1px solid #333;
+border-radius:15px;padding:15px;min-height:250px;
+}
+#messages{min-height:200px;line-height:1.8}
+input{
+width:75%;padding:14px;border-radius:10px;
+border:1px solid #444;background:#222;color:white;
+}
+button{
+padding:14px;background:#e00020;color:white;
+border:0;border-radius:10px;cursor:pointer;
+}
+footer{text-align:center;color:#777;padding:25px}
+</style>
+</head>
+<body>
+<header>
+<h1>AMMAR GPT</h1>
+<p>مساعدك الذكي</p>
+</header>
+<main>
+<div class="welcome">
+<h2>مرحباً بك في عمار جي تي</h2>
+<p>مستقبلك مع الذكاء الاصطناعي يبدأ هنا</p>
+</div>
+<div class="chat">
+<div id="messages">أهلاً بك! أنا عمار جي تي.</div>
+<input id="msg" placeholder="اكتب رسالتك هنا...">
+<button onclick="send()">إرسال</button>
+</div>
+</main>
+<footer>© 2026 AMMAR GPT</footer>
+<script>
+function send(){
+let input=document.getElementById('msg');
+let box=document.getElementById('messages');
+if(!input.value.trim())return;
+box.innerHTML += '<p><b>أنت:</b> '+input.value.replace(/[&<>"']/g,'')+'</p>';
+input.value='';
+}
+</script>
+</body>
+</html>
